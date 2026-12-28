@@ -1,0 +1,17 @@
+{
+ "name": "semib_daso",
+ "group": "B5",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "balanced test top-1 (36 classes, long-tailed training)",
+ "value": 0.7964,
+ "chance": 0.7903,
+ "first10_loss": 0.67232,
+ "last10_loss": 0.0135,
+ "gpu_h": 0.044,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 12:32",
+ "notes": "DASO (Oh et al. 2022): pseudo-label = blend of the linear prediction and a semantic prediction (cosine to EMA class prototypes of labelled features, T 0.3), semantic weight v_k = sqrt(n^_k / max n^) from the EMA pseudo-label counts; Crop36-LT: 1044 labelled (max 71 / min 7 per class), 9529 unlabelled, 4000 steps; seed 777"
+}
